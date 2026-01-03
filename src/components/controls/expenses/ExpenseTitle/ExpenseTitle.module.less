@@ -1,0 +1,25 @@
+@import '@styles/consts/colors.less';
+@import '@styles/consts/variables.less';
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding-bottom: 0.46875rem;
+    border-bottom: 1px @expense-line-color solid;
+    margin-bottom: 1.59375rem;
+}
+
+.day {
+    color: @day-expense-foreground;
+    font-weight: 700;
+    font-size: 1.125rem;
+    line-height: 1.875rem;
+}
+
+.more {
+    align-self: center;
+
+    &:hover {
+        filter: brightness(@hover-brightness);
+    }
+}

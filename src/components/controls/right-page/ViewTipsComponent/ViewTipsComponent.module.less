@@ -1,0 +1,62 @@
+@import '@styles/consts/colors.less';
+
+.container {
+    border-radius: .9375rem;
+    background: @view-tips-background;
+    display: grid;
+    margin-top: 6.3125rem;
+    
+    @horisontal-padding: 1.5625rem;
+    padding-left: @horisontal-padding;
+    padding-right: @horisontal-padding;
+    padding-bottom: 1.5625rem;
+}
+
+.images {
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: end;
+    margin-top: -1.875rem;
+    margin-bottom: 1.2231rem;
+}
+
+.flower-image {
+    width: 3.2656rem;
+    height: 5.625rem;
+    justify-self: end;
+    align-self: center;
+}
+
+.box-image {
+    height: 4.5269rem;
+    width: 4.5269rem;
+}
+
+.heading {
+    font-size: 1rem;
+    padding-bottom: 0;
+    margin-bottom: .25rem;
+}
+
+.description {
+    color: @view-tips-text-foreground;
+    opacity: 0.7;
+    letter-spacing: .0269rem;
+    line-height: 1.3125rem;
+    font-size: .75rem;
+}
+
+.button {
+    border: 0;
+    border-radius: .5rem;
+    color: @view-tips-button-foreground;
+    background: @view-tips-button-background;
+    padding: .8125rem 3.875rem;
+    font-size: .8125rem;
+    font-weight: 700;
+    letter-spacing: .0938rem;
+    margin-top: 1.25rem;
+    align-self: center;
+    
+    @horisontal-margin: 1.5625rem;
+}

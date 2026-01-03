@@ -1,0 +1,16 @@
+@import '@styles/consts/colors.less';
+@import '@styles/consts/variables.less';
+
+.container {
+    background: @main-panel-background;
+    color: black;
+    border-radius: @main-page-corner-radius;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    height: 860px;
+
+    &, & > * {
+        box-sizing: border-box;
+        height: 860px;
+    }
+}

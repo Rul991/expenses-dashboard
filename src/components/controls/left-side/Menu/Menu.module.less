@@ -1,0 +1,41 @@
+@import '@styles/consts/colors.less';
+
+.container {
+    display: grid;
+}
+
+.button {
+    color: @menu-choosed-foreground;
+    opacity: 0.5;
+    text-decoration: none;
+    line-height: 2.1875rem;
+    font-size: 1.5625rem;
+    margin-bottom: 1.875rem;
+    font-weight: 700;
+    letter-spacing: 0rem;
+    .borderable();
+
+    &:hover {
+        opacity: 0.7;
+    }
+}
+
+.borderable(@border-width: 0.375rem) {
+    border-left: @border-width solid @menu-choosed-foreground;
+    border-left-width: 0px;
+    border-radius: 0.3rem;
+
+    &:hover {
+        border-left-width: @border-width;
+        padding-left: calc(@border-width * 1.5);
+    }
+}
+
+.choosed-button {
+    opacity: 1;
+    .borderable();
+
+    &:hover {
+        opacity: 0.85;
+    }
+}

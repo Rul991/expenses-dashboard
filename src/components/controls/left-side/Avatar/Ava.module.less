@@ -1,0 +1,65 @@
+@import '@styles/consts/colors.less';
+@import '@styles/consts/animations.less';
+
+@image-size: 4.5rem;
+
+.container {
+    margin-bottom: 7.3125rem;
+    margin-top: 3.75rem;
+}
+
+.image-div {
+    position: relative;
+}
+
+.image {
+    width: @image-size;
+    height: @image-size;
+    border-radius: 0.8125rem;
+    margin-bottom: 1.25rem;
+}
+
+.shakeable:hover {
+    animation: shake 0.3s;
+}
+
+.scalable(@font-size: 1rem, @boost: 0.2) {
+    &:hover {
+        font-size: calc(@font-size * (1 + (@boost / 10)));
+        transform: scale(@boost + 1);
+    }
+}
+
+.notification {
+    @size: 1.8125rem;
+    @font-size: 0.8125rem;
+
+    display: grid;
+    border-radius: 50%;
+    background-color: @notification-background;
+
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+
+    font-size: @font-size;
+    width: @size;
+    height: @size;
+
+    position: absolute;
+    top: calc(-@size / 2);
+    left: calc(@image-size - @size / 2);
+    .scalable(@font-size);
+}
+
+.email {
+    color: @email-color;
+    line-height: 1.6875rem;
+    font-size: 1.0625rem;
+}
+
+.name {
+    line-height: 2.1875rem;
+    font-size: 1.875rem;
+    font-weight: 700;
+}

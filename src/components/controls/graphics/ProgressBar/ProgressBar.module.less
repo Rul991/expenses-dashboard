@@ -1,0 +1,50 @@
+@import '@styles/consts/variables.less';
+
+@font-size: 0.8125rem;
+@line-height: 1.5rem;
+@letter-spacing: 0.46px;
+
+.container {
+    margin-top: 1.875rem;
+}
+
+.info {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    margin-bottom: 0.5rem;
+}
+
+.title {
+    font-weight: 500;
+}
+
+.title, .count {
+    font-size: @font-size;
+    line-height: @line-height;
+    letter-spacing: @letter-spacing;
+}
+
+.progress {
+    &-line {
+        opacity: 1;
+        color: #000;
+
+        &:hover {
+            filter: brightness(1.1);
+        }
+    }
+
+    &-background {
+        width: 100%;
+        opacity: 1;
+
+        &:hover {
+            filter: brightness(@hover-brightness);
+        }
+    }
+
+    &-line, &-background {
+        border-radius: 0.3125rem;
+        height: 0.3125rem;
+    }
+}

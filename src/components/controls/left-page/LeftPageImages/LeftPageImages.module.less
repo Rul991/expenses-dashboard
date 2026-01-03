@@ -1,0 +1,39 @@
+@import '@styles/consts/variables.less';
+@default-margin: -6.14px;
+
+.size(@additional: 0rem) {
+    width: calc(@additional + 1.94625rem);
+    height: calc(@additional + 1.95rem);
+}
+
+.container {
+    display: flex;
+    align-items: center;
+
+    & > .image {
+        @hover-margin: 0;
+
+        .size;
+        border: 2.08px solid #fff;
+        border-radius: 50%;
+        margin-left: @default-margin;
+        box-sizing: border-box;
+
+        &:hover {
+            margin-left: @hover-margin;
+        }
+
+        &:first-child {
+            margin-left: @hover-margin;
+        }
+    }
+}
+
+.plus {
+    margin-left: 0.8625rem;
+    .size(-2px);
+
+    &:hover {
+        filter: brightness(@hover-brightness);
+    }
+}

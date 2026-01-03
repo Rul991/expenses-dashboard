@@ -1,0 +1,57 @@
+@import '@styles/consts/colors.less';
+@import '@styles/consts/variables.less';
+
+.image-size(@image-size: 3rem) {
+    width: @image-size;
+    height: @image-size;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    column-gap: 1.0625rem;
+    margin-bottom: 1.5rem;
+}
+
+.image {
+    .image-size(1.125rem);
+    align-self: center;
+    justify-self: center;
+
+    &:hover {
+        transform: scale(1.25);
+        filter: drop-shadow(0 0 0.4rem #ffffff5b);
+    }
+}
+
+.image-background {
+    display: grid;
+    .image-size;
+    border-radius: 50%;
+}
+
+.type {
+    font-size: 1rem;
+    font-weight: 500;
+    color: @expense-type-foreground;
+    letter-spacing: 0.34px;
+}
+
+.date-and-product {
+    font-size: calc(14rem / 16);
+    padding-top: 0.25rem;
+    opacity: 0.5;
+    color: @product-and-date-foreground;
+    letter-spacing: 0.5px;
+
+    &:hover {
+        filter: brightness(calc(@hover-brightness / 10));
+    }
+}
+
+.price {
+    text-align: right;
+    color: @expense-price-foreground;
+    font-weight: 700;
+    font-size: 1rem;
+}

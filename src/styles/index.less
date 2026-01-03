@@ -1,0 +1,55 @@
+@import '@styles/font-faces.less';
+@import '@styles/consts/colors.less';
+
+body,
+html,
+#root {
+    padding: 0;
+    margin: 0;
+    border: 0;
+
+    background-color: @total-background;
+    color: @default-foreground;
+}
+
+#root {
+    padding: 1.25rem;
+    display: grid;
+    grid-template-columns: auto 1fr;
+}
+
+* {
+    font-family: 'Poppins';
+    box-sizing: border-box;
+
+    & > * {
+        transition: all 0.3s ease-in-out;
+    }
+}
+
+h1 {
+    line-height: 3.125rem;
+    font-size: 2.5rem;
+}
+
+h1, h2 {
+    color: @header-foreground;
+    font-weight: 700;
+}
+
+h1, h2, h3 {
+    margin: 0;
+}
+
+h2 {
+    line-height: 1.875rem;
+    font-size: 1.25rem;
+}
+
+h3 {
+    opacity: 0.5;
+    letter-spacing: 0.34px;
+    font-size: 1rem;
+    color: @subheader-foreground;
+    font-weight: 400;
+}
